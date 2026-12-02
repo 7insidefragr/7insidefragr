@@ -1,26 +1,21 @@
-![7insidefragr · 写作实验](assets/writing-desk.svg)
+<p align="center"><img src="assets/writing-desk.svg" alt="7insidefragr 的写作与技术手记" width="960"></p>
 
-我在做中文短文的写作工具。我感兴趣的是改稿时那个很小的决定：一句话写得挺好，还有没有必要留？
+我用中文写作，也给自己的写作过程做工具。喜欢读两份只差一句话的稿子，琢磨为什么有一份愿意再读一遍。
 
-## 正在做的项目
+### 最近关心的事
 
-**[二稿 · Second Draft Lab](https://github.com/7insidefragr/second-draft-lab)**
+- 一篇文章从两百字写到两千字，哪里需要多一个场景，哪里只需要删一句。
+- 作者对一篇稿子的批注，换到下一篇还能不能用。
 
-给同一道题留两份稿子，打乱顺序，请读者选一篇。喜欢哪句、想删哪句，理由会记下来。如果某条编辑建议反复有用，再换几道新题检验。
+### 桌上常用
 
-[读一组样稿：照相馆的最后一张证件照](https://github.com/7insidefragr/second-draft-lab/blob/main/examples/reading.md)　·　[在自己电脑上试写](https://github.com/7insidefragr/second-draft-lab#用自己的题目写)
+![Python](https://img.shields.io/badge/Python-23473b?logo=python&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-365747?logo=sqlite&logoColor=white)
+![Markdown](https://img.shields.io/badge/Markdown-545649?logo=markdown&logoColor=white)
+![Codex CLI](https://img.shields.io/badge/Codex_CLI-614b3e)
 
-## 写作工具箱
+### 提交足迹
 
-![Python](https://img.shields.io/badge/Python-18392f?style=flat&logo=python&logoColor=fff)
-![SQLite](https://img.shields.io/badge/SQLite-34564a?style=flat&logo=sqlite&logoColor=fff)
-![Markdown](https://img.shields.io/badge/Markdown-51554a?style=flat&logo=markdown&logoColor=fff)
-![Codex CLI](https://img.shields.io/badge/Codex_CLI-514838?style=flat)
+![根据 GitHub 贡献记录更新的动画](assets/contribution-snake.svg)
 
-最近在试一件事：把结尾的道理删掉，再读一遍前面那个动作，看看故事还剩多少。
-
-## 提交足迹
-
-![每天根据我的 GitHub 贡献记录更新的动画](assets/contribution-snake.svg)
-
-<!-- 有公开博客和订阅源后，在这里添加文章列表。 -->
+<!-- 以后在这里接入自己的博客订阅源。 -->
