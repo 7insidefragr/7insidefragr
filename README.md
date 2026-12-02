@@ -1,8 +1,21 @@
-<a href="https://github.com/7insidefragr/PhysicalAI-Engine"><img src="assets/physical-ai-engine.svg" alt="PhysicalAI-Engine · 快速物理预测，三维溃坝实验水位与预测曲线" width="960"></a>
+<a href="https://github.com/7insidefragr/PhysicalAI-Engine">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/physical-ai-cover-mobile.png">
+    <img src="assets/physical-ai-cover.png" width="1200" alt="Physical AI · 物理系统的快速预测。图为开源引擎计算的三维溃坝粒子场，开闸后 0.80 秒。">
+  </picture>
+</a>
 
-我在做一个开源的快速物理预测引擎。第一个问题是，水闸打开后，波前什么时候抵达下游，水位会升到多高？首版用 GPU 计算粗粒子轨迹，再用细解训练的模型修正水位。
+## 给定精度要求，物理预测可以有多快？
 
-在留出的水深工况上，预测 2 秒物理过程耗时 5.50 秒，两个探针的合并水位误差从 6.05 cm 降至 4.42 cm（三次运行的中位数）。[项目与运行方法](https://github.com/7insidefragr/PhysicalAI-Engine) · [实验对照曲线](https://github.com/7insidefragr/PhysicalAI-Engine/blob/main/benchmarks/test02/water-level.png)
+我开发 **PhysicalAI-Engine**，研究如何在有限的计算预算下预测物理系统的演化。数值求解器负责推进动力学，学习模型估计粗分辨率带来的偏差。对于波动问题，除了平均误差，我还关心波前何时抵达、首峰有多高。
+
+### 开源研究 · 三维自由液面预测
+
+首个公开基准采用 SPHERIC 三维溃坝实验。引擎在 GPU 上推进粒子运动，用学习模型修正局部水位，预测结果与下游、水库内两处探针的实测记录逐时对照。封面取自本项目在开闸后 0.80 秒的模拟，展示 13,365 个流体粒子的空间分布。
+
+在留作验证的水深工况上，开启修正后，两个探针的合并水位误差从 **6.05 cm 降至 4.42 cm**，预测 2 秒物理过程的耗时从 **5.27 s 增至 5.50 s**。数据为同一张 RTX 4080 SUPER 上三次运行的中位数。
+
+[查看引擎与模型权重](https://github.com/7insidefragr/PhysicalAI-Engine) · [查看实验水位曲线](https://github.com/7insidefragr/PhysicalAI-Engine/blob/main/benchmarks/test02/water-level.png) · [复现实验](https://github.com/7insidefragr/PhysicalAI-Engine/blob/main/benchmarks/reproduce.py)
 
 <details>
 <summary>写作与工具</summary>
@@ -23,8 +36,9 @@
 
 </details>
 
-### 提交足迹
+<details>
+<summary>提交足迹</summary>
 
 ![根据 GitHub 贡献记录更新的动画](assets/contribution-snake.svg)
 
-<!-- 以后在这里接入自己的博客订阅源。 -->
+</details>
