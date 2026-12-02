@@ -18,3 +18,9 @@
 ![Codex CLI](https://img.shields.io/badge/Codex_CLI-514838?style=flat)
 
 最近在试一件事：把结尾的道理删掉，再读一遍前面那个动作，看看故事还剩多少。
+
+## 提交足迹
+
+![每天根据我的 GitHub 贡献记录更新的动画](assets/contribution-snake.svg)
+
+<!-- 有公开博客和订阅源后，在这里添加文章列表。 -->
