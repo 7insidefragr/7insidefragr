@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="230" viewBox="0 0 960 230" role="img" aria-labelledby="t d">
+  <title id="t">7insidefragr 的写作实验</title><desc id="d">墨绿底色上，两行手稿被朱红色铅笔轻轻划过，旁边留下改写的记号。</desc>
+  <defs><pattern id="paper" width="25" height="25" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".8" fill="#aec2a8" opacity=".15"/></pattern></defs>
+  <style>
+    .markup{stroke-dasharray:360;stroke-dashoffset:0;animation:edit 7s ease-out infinite}
+    @keyframes edit{0%,13%{stroke-dashoffset:360}55%,100%{stroke-dashoffset:0}}
+    @media(prefers-reduced-motion:reduce){.markup{animation:none}}
+  </style>
+  <rect width="960" height="230" rx="14" fill="#18392f"/><rect width="960" height="230" rx="14" fill="url(#paper)"/>
+  <g transform="translate(43 0)" font-family="Georgia,serif" fill="#fcf5e4">
+    <text y="63" fill="#c2ceaf" font-family="monospace" font-size="16" letter-spacing="2">7insidefragr</text>
+    <text y="130" font-family="Georgia,'Songti SC','Noto Serif CJK SC',serif" font-size="48">写作实验</text>
+    <text y="171" font-style="italic" font-size="24" fill="#cbd8bf">Notes on the second draft</text>
+  </g>
+  <g transform="translate(646 35) rotate(-4 110 70)">
+    <rect width="226" height="158" rx="4" fill="#f3ead3"/>
+    <g stroke="#8b937f" stroke-width="3" stroke-linecap="round"><path d="M22 35h110 M22 57h180 M22 79h134 M22 101h159 M22 123h97"/></g>
+    <path class="markup" d="M103 59q44-10 85-5 M78 101q24 9 60-2 M146 109l6-12 8 11 M161 113q19 9 42-1" fill="none" stroke="#a44431" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>

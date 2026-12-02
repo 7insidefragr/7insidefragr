@@ -1,0 +1,30 @@
+name: Contribution animation
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '27 3 * * *'
+  push:
+    paths: ['.github/workflows/contributions.yml']
+permissions:
+  contents: write
+concurrency: profile-animation
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: assets/contribution-snake.svg?color_snake=%23af593d&color_dots=%23ebeee3,%23c6d6af,%238eb28e,%23558069,%2325473b
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Save refreshed artwork
+        run: |
+          git add assets/contribution-snake.svg
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Refresh contribution animation'
+            git push
+          fi
