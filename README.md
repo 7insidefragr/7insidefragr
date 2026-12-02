@@ -1,5 +1,9 @@
 <p align="center"><img src="assets/writing-desk.svg" alt="7insidefragr 的写作与技术手记" width="960"></p>
 
+### 当前项目 · SphPulse
+
+用粗粒子仿真快速预测水位，再用独立细解训练输出修正模型。首版公开了 GPU 代码、模型权重和与真实溃坝实验的对照结果。[查看 SphPulse](https://github.com/7insidefragr/SphPulse)
+
 我用中文写作，也给自己的写作过程做工具。喜欢读两份只差一句话的稿子，琢磨为什么有一份愿意再读一遍。
 
 ### 最近关心的事
